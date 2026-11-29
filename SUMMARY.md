@@ -649,6 +649,7 @@
       * [Cloudflare Tunnel Easy Setup](cloudflare/networking/tunnel/cloudflare-tunnel-easy-setup.md)
       * [Cloudflare Tunnel: Replicas and High Availability](cloudflare/networking/tunnel/cloudflare-tunnel-replicas-and-high-availability.md)
       * [Secure Remote Desktop Access Using Cloudflare Tunnel and Client-Side cloudflared](cloudflare/networking/tunnel/secure-remote-desktop-access-using-cloudflare-tunnel-and-client-side-cloudflared.md)
+      * [Secure Microsoft SQL Server (MSSQL) Remote Access Using Cloudflare Tunnel and Zero Trust Access – TC](cloudflare/networking/tunnel/secure-microsoft-sql-server-mssql-remote-access-using-cloudflare-tunnel-and-zero-trust-access-tc.md)
   * [Zero Trust](cloudflare/zero-trust/README.md)
     * [Traffic Controls](cloudflare/zero-trust/traffic-controls/README.md)
       * [From Perimeter Security to Zero Trust: Implementing Cloudflare One for Enterprise Traffic Control on](cloudflare/zero-trust/traffic-controls/from-perimeter-security-to-zero-trust-implementing-cloudflare-one-for-enterprise-traffic-control-on.md)
