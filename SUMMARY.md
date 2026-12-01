@@ -232,6 +232,7 @@
     * [Automated Bulk Microsoft SQL Server Database Restoration](database-servers/powershell-scripts/automated-bulk-microsoft-sql-server-database-restoration.md)
     * [SQL Server: Create a Login, Assign DB\_OWNER Permissions, and Verify Database Access](database-servers/powershell-scripts/sql-server-create-a-login-assign-db_owner-permissions-and-verify-database-access.md)
     * [SQL Server: Reset Login Password and Remap Database Users Across Multiple Databases](database-servers/powershell-scripts/sql-server-reset-login-password-and-remap-database-users-across-multiple-databases.md)
+    * [PowerShell MSSQL cleanup script](database-servers/powershell-scripts/powershell-mssql-cleanup-script.md)
   * [MS SQL](database-servers/ms-sql/README.md)
     * [Download and Install](database-servers/ms-sql/download-and-install.md)
     * [Install SSMS](database-servers/ms-sql/install-ssms.md)
