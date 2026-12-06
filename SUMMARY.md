@@ -646,6 +646,8 @@
 * [Production Architectures](production-architectures/README.md)
   * [Building a Segmented Reverse Proxy and Load Balancing Architecture Using OPNsense, HAProxy and IIS](production-architectures/building-a-segmented-reverse-proxy-and-load-balancing-architecture-using-opnsense-haproxy-and-iis.md)
 * [Cloudflare](cloudflare/README.md)
+  * [Compute](cloudflare/compute/README.md)
+    * [Workers and Pages](cloudflare/compute/workers-and-pages.md)
   * [Networking](cloudflare/networking/README.md)
     * [Tunnel](cloudflare/networking/tunnel/README.md)
       * [Cloudflare Tunnel Easy Setup](cloudflare/networking/tunnel/cloudflare-tunnel-easy-setup.md)
