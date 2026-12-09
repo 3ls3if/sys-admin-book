@@ -2,7 +2,7 @@
 description: Simple yet effective guide
 ---
 
-# ▶️ INTRO
+# REAL WORLD SYSTEM ADMIN METHODOLOGY AND TOOLS
 
 ### About
 
