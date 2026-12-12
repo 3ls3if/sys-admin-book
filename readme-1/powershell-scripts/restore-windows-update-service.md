@@ -1,3 +1,7 @@
+---
+icon: rotate
+---
+
 # Restore Windows Update Service
 
 The below script will restore windows server update services if it is corrupted.\
