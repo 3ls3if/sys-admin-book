@@ -57,6 +57,7 @@
     * [Configuring Windows Firewall for FileZilla Server](readme-1/ftp-server/configuring-windows-firewall-for-filezilla-server.md)
     * [FileZilla: Password reset](readme-1/ftp-server/filezilla-password-reset.md)
     * [Generate a New Self-Signed Certificate](readme-1/ftp-server/generate-a-new-self-signed-certificate.md)
+    * [Configuring Secure FTP on Windows Server](readme-1/ftp-server/configuring-secure-ftp-on-windows-server.md)
   * [Group Policy](readme-1/group-policy/README.md)
     * [Block Access to the Control Panel for All Users](readme-1/group-policy/block-access-to-the-control-panel-for-all-users.md)
     * [Create a Logon Banner (Legal Notice)](readme-1/group-policy/create-a-logon-banner-legal-notice.md)
