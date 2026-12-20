@@ -290,6 +290,7 @@
   * [Jira Ticketing System](it-ticketing-systems/jira-ticketing-system.md)
 * [AWS Environment](aws-environment/README.md)
   * [Introduction](aws-environment/introduction.md)
+  * [Amazon EC2 with Auto Scaling and Load Balancing](aws-environment/amazon-ec2-with-auto-scaling-and-load-balancing.md)
 * [Git/GitHub](git-github/README.md)
   * [Git & GitHub Cheat Sheet (Version Control Workflow)](git-github/git-and-github-cheat-sheet-version-control-workflow.md)
   * [A Quick Guide to Pushing Local Projects to GitHub (Branches & Versions)](git-github/a-quick-guide-to-pushing-local-projects-to-github-branches-and-versions.md)
